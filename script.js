@@ -40,7 +40,7 @@ rollDice.addEventListener('click', function () {
     if (playing) {
         const dice = Math.trunc(Math.random() * 6 + 1)
         diceImg.classList.remove('hidden')
-        diceImg.src = `dice-${dice}.png`
+        diceImg.src = `./assets/dice-${dice}.png`
         if (dice !== 1) {
             currentScore += dice
             document.getElementById(`current--${activePlayer}`).textContent = currentScore
