@@ -25,9 +25,9 @@ const init = () => {
     player1.classList.remove('player--winner')
     player0.classList.add('player--active')
     player1.classList.remove('player--active')
-
 }
 init()
+
 const switchPlayer = () => {
     document.getElementById(`current--${activePlayer}`).textContent = 0
     currentScore = 0
@@ -35,6 +35,7 @@ const switchPlayer = () => {
     player0.classList.toggle('player--active')
     player1.classList.toggle('player--active')
 }
+
 rollDice.addEventListener('click', function () {
     if (playing) {
         const dice = Math.trunc(Math.random() * 6 + 1)
